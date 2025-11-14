@@ -142,4 +142,4 @@ Se quiser, posso também:
 ✅ gerar um **PDF**
 ✅ criar uma comparação **Ubuntu vs Manjaro**
 
-Quer alguma dessas opções?
+# imagen
