@@ -1,4 +1,4 @@
-<html>
+# <html>
 <body>
 <!--StartFragment--><html><head></head><body><p>Aqui está um <strong>resumo completo, técnico e detalhado sobre Manjaro</strong>, perfeito para colocar no GitHub. Está em estilo <strong>README.md</strong>, organizado e profissional.</p>
 <hr>
