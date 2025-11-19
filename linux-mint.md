@@ -310,3 +310,7 @@ Se quiser, posso também:
 
 # imagens importantes
 
+<img width="866" height="735" alt="Captura de tela 2025-11-19 134008" src="https://github.com/user-attachments/assets/208da5c0-ff54-4ae9-920f-80f1047ac5b5" />
+
+# imagens do disco de armazenamento
+<img width="1012" height="534" alt="Captura de tela 2025-11-19 134950" src="https://github.com/user-attachments/assets/2be9b6ad-7d3e-492a-9ff7-0aa070092d07" />
