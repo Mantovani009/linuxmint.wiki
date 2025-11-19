@@ -104,15 +104,45 @@ Foi demonstrado como instalar uma versão mais recente do kernel no Linux Mint, 
 
 ## Kernel
 
-pesquisei o que é o kernel e para que ele serve, compreendendo seu papel como núcleo do sistema operacional.
+🔍 O que é e para que serve o Kernel
+
+O que é: É o núcleo do sistema operacional Linux.
+
+Para que serve:
+
+Controla o hardware
+
+Faz a comunicação entre hardware e software
+
+Gerencia memória, processos e drivers
 
 ## OEM
 
-Também foi pesquisado o significado de OEM e sua finalidade em sistemas pré-instalados e customizados.
+O que é e para que serve o OEM
+
+O que é: Sigla para Original Equipment Manufacturer (Fabricante Original do Equipamento).
+
+Para que serve:
+
+Versões OEM do sistema são adaptadas pelos fabricantes para rodar em hardwares específicos (Dell, HP, Lenovo).
+
+Incluem drivers e otimizações feitas pelo fabricante.
 
 ## Kernel-OEM
 
-Por fim, foi estudado o Kernel-OEM, entendendo sua função como uma versão mais nova e otimizada do kernel, destinada a computadores e hardwares recentes.
+O que é e para que serve o Kernel-OEM
+
+O que é: Uma versão especial do Kernel feita para computadores de fabricantes específicos (ex: Dell, Lenovo).
+
+Para que serve:
+
+Melhor compatibilidade com hardware novo
+
+Drivers adicionais integrados
+
+Mais estabilidade em máquinas OEM
+
+Soluciona problemas de reconhecimento de dispositivos em laptops modernos
 
 # imagen do walpaper conhecido como cockpit
 <img width="1277" height="955" alt="Captura de tela de 2025-11-19 16-16-05" src="https://github.com/user-attachments/assets/798409d6-4d47-4844-b28d-495a992b1e14" />
