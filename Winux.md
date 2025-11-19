@@ -130,14 +130,5 @@ Trabalha com servidores Linux mas usa Windows como principal
 
 Deseja compatibilidade máxima de softwares
 
-
-
----
-
-Conclusão
-
-O Winux não é uma distro única, mas sim um conceito poderoso: unir a simplicidade e compatibilidade do Windows com a liberdade e desempenho do Linux.
-Para estudo, desenvolvimento ou produtividade, o Winux oferece o melhor dos dois mundos.
-
-
----
+## imagens
+<img width="866" height="735" alt="Captura de tela 2025-11-19 134008" src="https://github.com/user-attachments/assets/c902435e-fac8-424a-b89e-d1224dd54f10" />
