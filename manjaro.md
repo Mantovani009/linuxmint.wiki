@@ -134,13 +134,5 @@ Drivers atualizados e ótima performance.
 Sistema sempre atualizado com softwares recentes.
 
 ---
-
-Se quiser, posso também:
-
-✅ transformar isso em **README.md** pronto para colar
-✅ colocar **badges**, cores e emojis
-✅ gerar um **PDF**
-✅ criar uma comparação **Ubuntu vs Manjaro**
-
-# imagen
+# imagens
 <img width="1254" height="739" alt="Captura de tela 2025-11-14 163747" src="https://github.com/user-attachments/assets/4d1e8e55-4872-4da4-852a-f966caad30fd" />
