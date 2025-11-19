@@ -114,5 +114,5 @@ Também foi pesquisado o significado de OEM e sua finalidade em sistemas pré-in
 
 Por fim, foi estudado o Kernel-OEM, entendendo sua função como uma versão mais nova e otimizada do kernel, destinada a computadores e hardwares recentes.
 
-imagens
+# imagen do walpaper conhecido como cockpit
 <img width="1277" height="955" alt="Captura de tela de 2025-11-19 16-16-05" src="https://github.com/user-attachments/assets/798409d6-4d47-4844-b28d-495a992b1e14" />
