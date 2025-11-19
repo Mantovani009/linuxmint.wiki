@@ -104,7 +104,7 @@ Foi demonstrado como instalar uma versão mais recente do kernel no Linux Mint, 
 
 ## Kernel
 
-O aluno pesquisou o que é o kernel e para que ele serve, compreendendo seu papel como núcleo do sistema operacional.
+pesquisei o que é o kernel e para que ele serve, compreendendo seu papel como núcleo do sistema operacional.
 
 ## OEM
 
