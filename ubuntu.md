@@ -159,4 +159,6 @@ Alta estabilidade e suporte de longo prazo.
 
 Ideal para estudos, trabalho, produtividade e navegação.
 
----
+## imagens
+
+<img width="879" height="800" alt="Captura de tela 2025-11-19 134145" src="https://github.com/user-attachments/assets/33229054-f2e8-4f68-8a0b-3ec3534f18c1" />
