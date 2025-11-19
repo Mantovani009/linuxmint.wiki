@@ -1,6 +1,4 @@
-Aqui está o **resumo do Ubuntu formatado com H1, H2 e H3**, perfeito para colocar no GitHub como README.md:
 
----
 
 # 🐧 Ubuntu — Resumo Completo
 
@@ -162,12 +160,3 @@ Alta estabilidade e suporte de longo prazo.
 Ideal para estudos, trabalho, produtividade e navegação.
 
 ---
-
-Se quiser, posso também:
-
-✅ colocar **badges** no topo
-✅ gerar uma versão ainda mais técnica
-✅ criar um **README.md estilizado**
-✅ gerar um **PDF** com formatação profissional
-
-Quer alguma dessas versões?
