@@ -145,3 +145,6 @@ Soluciona problemas de reconhecimento de dispositivos em laptops modernos
 
 # imagen do walpaper conhecido como cockpit
 <img width="1277" height="955" alt="Captura de tela de 2025-11-19 16-16-05" src="https://github.com/user-attachments/assets/798409d6-4d47-4844-b28d-495a992b1e14" />
+
+# imagen kernel oem
+<img width="653" height="461" alt="Captura de tela de 2025-11-19 16-16-05" src="https://github.com/user-attachments/assets/048172c5-aa93-4871-9d2f-bea57a04c540" />
