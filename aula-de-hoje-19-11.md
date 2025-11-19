@@ -1,6 +1,5 @@
 
-# Aula 19/11/2025 – Continuação da Aula de 12/11/2025
-
+# Aula 19/11/2025 
 ## Descrição Geral da Aula
 
 A aula de hoje, 19/11/2025, deu continuidade ao conteúdo iniciado em 12/11/2025 sobre o Linux Mint, envolvendo atividades práticas de autenticação, configuração, personalização do sistema e pesquisa técnica. Durante a aula, vários procedimentos foram realizados para reforçar o uso do sistema operacional e o entendimento de seus componentes essenciais.
