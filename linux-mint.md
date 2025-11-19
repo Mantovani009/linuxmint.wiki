@@ -299,15 +299,6 @@ Edições XFCE e MATE são extremamente leves.
 
 Ambiente estável e pronto para programar.
 
----
-
-Se quiser, posso também:
-
-✅ criar uma versão **ainda mais técnica**
-✅ gerar um **README.md estilizado com badges**
-✅ adicionar mais **comandos avançados** do terminal
-✅ fazer um **PDF pronto**
-
 # imagens importantes
 
 <img width="866" height="735" alt="Captura de tela 2025-11-19 134008" src="https://github.com/user-attachments/assets/208da5c0-ff54-4ae9-920f-80f1047ac5b5" />
